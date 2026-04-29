@@ -1,5 +1,10 @@
-# Status
-This is the supplement template for IHE-Profiles using the IG publisher. repository is under-construction. Please try using it. If you have questions, contact John Moehrke. 
+# PCC.Patients
+This GITHUB repository is the source content for (TODO).
 
-Instructions [are found here](https://github.com/IHE/supplement-template/wiki/Getting-Started)
+Add Brief Description
 
+This Continuous Build is at (add URL)
+
+Formal Publication is at  (TODO)
+
+History of publications is at (TODO)
